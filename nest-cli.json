@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json.schemastore.org/nest-cli",
+  "collection": "@nestjs/schematics",
+  "sourceRoot": "apps/be-chat-app/src",
+  "compilerOptions": {
+    "deleteOutDir": true,
+    "webpack": true,
+    "tsConfigPath": "apps/be-chat-app/tsconfig.app.json"
+  },
+  "monorepo": true,
+  "root": "apps/be-chat-app",
+  "projects": {
+    "api-gateway": {
+      "type": "application",
+      "root": "apps/api-gateway",
+      "entryFile": "main",
+      "sourceRoot": "apps/api-gateway/src",
+      "compilerOptions": {
+        "tsConfigPath": "apps/api-gateway/tsconfig.app.json"
+      }
+    },
+    "be-chat-app": {
+      "type": "application",
+      "root": "apps/be-chat-app",
+      "entryFile": "main",
+      "sourceRoot": "apps/be-chat-app/src",
+      "compilerOptions": {
+        "tsConfigPath": "apps/be-chat-app/tsconfig.app.json"
+      }
+    }
+  }
+}
